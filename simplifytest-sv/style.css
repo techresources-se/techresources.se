@@ -22,3 +22,5 @@ a { color: var(--accent); }
 .links a { display: block; padding: 14px 0; text-decoration: none; font-weight: 600; }
 hr { border: none; border-top: 1px solid var(--line); margin: 32px 0 0; }
 @media (max-width: 560px) { .card { padding: 18px 16px; } }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 6px; }
+.store { display: inline-block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; }
