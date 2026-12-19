@@ -16,7 +16,7 @@
 <a class="brand" href="/simplifytest-sv/"><img src="/simplifytest-sv/icon.png" alt=""> Simplify Test - SV</a>
 <nav class="lang" aria-label="Språk / Language"><strong aria-current="page">SV</strong> | <a href="/simplifytest-sv/integritetspolicy/en/" hreflang="en" lang="en">EN</a></nav>
 <h1>Integritetspolicy</h1>
-<p class="meta">Simplify Test - SV · TechResources i Sverige AB · gäller från 13 december 2026</p>
+<p class="meta">Simplify Test - SV · TechResources i Sverige AB · gäller från 19 december 2026</p>
 
 <p class="lead"><strong>Kort sagt:</strong> ordtesten, ordlistan och resten av appen fungerar utan konto och
 skickar ingenting till oss. Bara <strong>Tala</strong>, där du pratar svenska och får svar av en AI, kräver
@@ -39,8 +39,8 @@ integritet:
 <p>De uppgifterna lämnar inte enheten genom appen, och vi kan inte se dem.</p>
 
 <h2>3. Tala – det här skickas och varför</h2>
-<p>Tala är en förhandsversion som senare blir en betald funktion. För att du ska få svar på det du
-säger behandlar vi:</p>
+<p>De första inspelningarna i Tala är gratis. Sedan kan du prenumerera. För att du ska få svar på det
+du säger, och för att veta vad som ingår för dig, behandlar vi:</p>
 <ul>
   <li><strong>Ditt konto:</strong> när du loggar in med Apple eller Google får vi ett id från dem, ditt namn och
   din e-postadress (med Apple kan du välja att dölja e-postadressen). Vi skapar ett eget
@@ -49,16 +49,23 @@ säger behandlar vi:</p>
   <li><strong>Texten och svaret:</strong> det du sa, utskrivet som text, och AI:ns svar: svengelska, rättelser,
   nya ord och tempo.</li>
   <li><strong>Inloggningen på din telefon:</strong> en inloggningsnyckel som sparas i telefonens säkra
-  lagring (Nyckelringen respektive Keystore), så att du förblir inloggad.</li>
+  lagring (Nyckelringen respektive Keystore), så att du förblir inloggad. Med inloggningen sparar vi
+  telefonens namn eller modell.</li>
   <li><strong>Kostnad per användning:</strong> hur mycket varje AI-svar kostade, kopplat till ditt användar-id,
   för att kunna sätta gränser per abonnemang.</li>
+  <li><strong>Din prenumeration:</strong> om du har en, vilken, i vilken butik den köptes, butikens id för köpet
+  och när perioden börjar och slutar. Vi får aldrig dina kortuppgifter; betalningen sköter Apple eller Google.</li>
+  <li><strong>Appen du använder:</strong> version och om det är iPhone eller Android, för att kunna hjälpa dig och
+  rätta fel.</li>
+  <li><strong>En kontrollsumma av ljudfilen:</strong> en kod som visar om samma fil skickas igen, för att stoppa
+  missbruk. Det går inte att återskapa ljudet från den.</li>
 </ul>
 <p><strong>Vi sparar bara texten, inte ljudet.</strong> Ljudet finns hos oss bara tills det har skrivits ut
 till text, sedan raderas det.</p>
 <p><strong>Säg inget privat i dina inspelningar:</strong> inga namn, adresser, personnummer, uppgifter om hälsa
 eller annat känsligt om dig själv eller andra. Prata om ämnet i appen.</p>
-<p>Rättslig grund: att ge dig tjänsten du har bett om (avtal). Driftloggar och säkerhet: berättigat
-intresse.</p>
+<p>Rättslig grund: att ge dig tjänsten du har bett om (avtal). Driftloggar, säkerhet och skydd mot
+missbruk: berättigat intresse.</p>
 
 <h2>4. Var uppgifterna behandlas</h2>
 <ul>
@@ -69,31 +76,42 @@ intresse.</p>
   <li><strong>Svaret</strong> på det du sa görs av en AI-modell (Claude från Anthropic) som vi använder genom
   Microsoft Azure i Sverige (Sweden Central). Den får bara texten, ämnet och längden, inte ditt namn eller din e-post.
   Uppgifterna används inte för att träna AI-modellerna.</li>
-  <li><strong>Apple och Google</strong> hanterar själva inloggningen enligt sina egna villkor.</li>
+  <li><strong>Prenumerationen</strong> hanteras med RevenueCat, Inc. i USA. När du loggar in i Tala kopplas appen
+  till RevenueCat, också om du inte prenumererar. De får ditt användar-id hos oss, dina köp av
+  prenumerationen och teknisk information: appens version, telefonens system och språk, när appen
+  senast användes och vilket land du är i (det räknas ut från IP-adressen, som sedan inte sparas). De får
+  inte ditt namn, din e-post, dina inspelningar eller dina texter från oss. RevenueCat är vårt
+  personuppgiftsbiträde, och överföringen till USA skyddas av EU-kommissionens
+  standardavtalsklausuler.</li>
+  <li><strong>Apple och Google</strong> hanterar själva inloggningen och betalningen enligt sina egna villkor.</li>
 </ul>
-<p>Konto, texter och svar lagras och behandlas i Sverige. Vi säljer inga uppgifter och delar dem inte med någon annan än de leverantörer som nämns ovan,
-som bara får behandla dem för vår räkning. Vi läser texter och svar bara när det behövs för att
+<p>Konto, texter och svar lagras och behandlas i Sverige; uppgifterna om prenumerationen behandlas
+också i USA. Vi säljer inga uppgifter och delar dem inte med någon annan än dem som nämns ovan. Våra
+leverantörer får bara behandla dem för vår räkning. Vi läser texter och svar bara när det behövs för att
 rätta fel eller förbättra tjänsten.</p>
 
 <h2>5. Hur länge vi sparar uppgifterna</h2>
 <ul>
   <li><strong>Ljudet</strong> raderas från servern så snart det har skrivits ut till text.</li>
   <li><strong>Texten och svaret</strong> sparas tills du tar bort inspelningen i appen eller tar bort ditt konto.</li>
-  <li><strong>Kontot</strong> och kostnadsuppgifterna sparas tills du tar bort kontot.</li>
+  <li><strong>Kontot</strong>, kostnadsuppgifterna och uppgifterna om prenumerationen sparas tills du tar bort
+  kontot. Då raderar vi dem också hos RevenueCat. Apple och Google har kvar sina egna köpuppgifter.</li>
+  <li><strong>Kontrollsumman av ljudfilen</strong> raderas när du tar bort inspelningen.</li>
   <li><strong>En raderad inspelning:</strong> texten och svaret raderas. Kvar finns bara att den fanns (datum,
-  ämne och längd), eftersom förhandsversionen tillåter högst 10 inspelningar och raderade räknas.
+  ämne och längd), eftersom antalet inspelningar är begränsat och raderade räknas.
   Det tas bort när du tar bort kontot.</li>
   <li><strong>Driftloggar</strong> innehåller id:n och tider, inte vad du sa, och sparas en kort tid.</li>
 </ul>
 
-<h2>6. Så tar du bort uppgifterna</h2>
+<h2 id="radera">6. Så tar du bort uppgifterna</h2>
 <ul>
   <li><strong>En inspelning:</strong> ta bort den i Tala. Texten och svaret raderas då från servern (se
   avsnitt 5 om vad som finns kvar).</li>
   <li><strong>Allt om dig:</strong> i Tala, tryck på <strong>Radera konto</strong> under ditt namn. Eller mejla
   <a href="mailto:info@techresources.se?subject=Radera%20mitt%20Tala-konto">info@techresources.se</a> från
   adressen du loggade in med. Då raderar vi <strong>allt</strong> vi har om dig: kontot, alla texter och svar,
-  kostnadsuppgifterna och inloggningarna. Vi bekräftar när det är gjort, senast inom en månad.
+  kostnadsuppgifterna, uppgifterna om prenumerationen och inloggningarna. Vi bekräftar när det är gjort,
+  senast inom en månad. En prenumeration fortsätter tills du säger upp den i App Store eller Google Play.
   Logga ut i Tala tar bort inloggningen från telefonen.</li>
   <li><strong>Resten av appen:</strong> Framsteg → Nollställ allt tar bort all övningshistorik. Om du
   avinstallerar appen tas allt som appen har sparat på telefonen bort.</li>

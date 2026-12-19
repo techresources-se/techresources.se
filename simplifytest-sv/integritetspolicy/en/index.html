@@ -16,7 +16,7 @@
 <a class="brand" href="/simplifytest-sv/"><img src="/simplifytest-sv/icon.png" alt=""> Simplify Test - SV</a>
 <nav class="lang" aria-label="Language / Språk"><a href="/simplifytest-sv/integritetspolicy/" hreflang="sv" lang="sv">SV</a> | <strong aria-current="page">EN</strong></nav>
 <h1>Privacy policy</h1>
-<p class="meta">Simplify Test - SV · TechResources i Sverige AB · in force from 13 December 2026</p>
+<p class="meta">Simplify Test - SV · TechResources i Sverige AB · in force from 19 December 2026</p>
 
 <p class="lead"><strong>In short:</strong> the word tests, the word list and the rest of the app work without an
 account and send nothing to us. Only <strong>Tala</strong>, where you speak Swedish and get feedback from an AI,
@@ -39,8 +39,8 @@ Questions about privacy:
 <p>This data does not leave the device through the app, and we cannot see it.</p>
 
 <h2>3. Tala – what is sent and why</h2>
-<p>Tala is a preview that will later become a paid feature. To give you feedback on what you say,
-we process:</p>
+<p>The first recordings in Tala are free. After that you can subscribe. To give you feedback on what
+you say, and to know what is included for you, we process:</p>
 <ul>
   <li><strong>Your account:</strong> when you sign in with Apple or Google, we receive an id from them, your name
   and your email address (with Apple you can choose to hide your email address). We create our own
@@ -50,17 +50,25 @@ we process:</p>
   <li><strong>The transcript and the feedback:</strong> what you said, written out as text, and the AI's
   feedback: Swinglish, corrections, new words and pace.</li>
   <li><strong>The sign-in on your phone:</strong> a sign-in key kept in the phone's secure storage (the
-  Keychain or the Keystore), so that you stay signed in.</li>
+  Keychain or the Keystore), so that you stay signed in. With the sign-in we store the phone's name or
+  model.</li>
   <li><strong>Cost per use:</strong> what each AI answer cost, linked to your user id, so that limits can be
   set per subscription.</li>
+  <li><strong>Your subscription:</strong> if you have one, which one, the store it was bought in, the store's id
+  for the purchase, and when the period starts and ends. We never receive your card details; Apple or
+  Google handles the payment.</li>
+  <li><strong>The app you use:</strong> its version and whether it is iPhone or Android, so that we can help you
+  and fix errors.</li>
+  <li><strong>A checksum of the audio file:</strong> a code that shows whether the same file is sent again, to
+  stop abuse. The audio cannot be recreated from it.</li>
 </ul>
 <p><strong>We keep only the text, not the audio.</strong> The audio stays with us only until it has been
 transcribed; then it is deleted.</p>
 <p><strong>Don't say anything private in your recordings:</strong> no names, addresses, personal identity
 numbers, health details or anything else sensitive about yourself or others. Talk about the topic in
 the app.</p>
-<p>Legal basis: providing the service you asked for (contract). Operational logs and security:
-legitimate interest.</p>
+<p>Legal basis: providing the service you asked for (contract). Operational logs,
+security and protection against abuse: legitimate interest.</p>
 
 <h2>4. Where the data is processed</h2>
 <ul>
@@ -71,26 +79,35 @@ legitimate interest.</p>
   <li><strong>The feedback</strong> on what you said comes from an AI model (Claude by Anthropic) that we use
   through Microsoft Azure in Sweden (Sweden Central). It receives only the text, the topic and the
   length, not your name or your email. The data is not used to train the AI models.</li>
-  <li><strong>Apple and Google</strong> handle the sign-in itself under their own terms.</li>
+  <li><strong>The subscription</strong> is handled with RevenueCat, Inc. in the USA. When you sign in to Tala, the app
+  connects to RevenueCat, even if you do not subscribe. They receive your user id with us, your
+  purchases of the subscription and technical information: the app's version, the phone's system and
+  language, when the app was last used and which country you are in (worked out from the IP address,
+  which is then not kept). They do not receive your name, your email, your recordings or your
+  transcripts from us. RevenueCat is our data processor, and the transfer to the USA is protected by the
+  European Commission's standard contractual clauses.</li>
+  <li><strong>Apple and Google</strong> handle the sign-in itself and the payment under their own terms.</li>
 </ul>
-<p>Account, transcripts and feedback are stored and processed in Sweden. We do not sell any data and
-do not share it with anyone other than the providers named above, who may process it only on our
-behalf. We read transcripts and feedback only when needed to fix errors or improve the service.</p>
+<p>Account, transcripts and feedback are stored and processed in Sweden; the data about the
+subscription is also processed in the USA. We do not sell any data and do not share it with anyone
+other than those named above. Our providers may process it only on our behalf. We read transcripts and feedback only when needed to fix errors or improve the service.</p>
 
 <h2>5. How long we keep the data</h2>
 <ul>
   <li><strong>The audio</strong> is deleted from the server as soon as it has been transcribed.</li>
   <li><strong>The transcript and the feedback</strong> are kept until you delete the recording in the app or
   delete your account.</li>
-  <li><strong>The account</strong> and the cost records are kept until you delete the account.</li>
+  <li><strong>The account</strong>, the cost records and the data about the subscription are kept until you delete
+  the account. We then delete them at RevenueCat too. Apple and Google keep their own purchase records.</li>
+  <li><strong>The checksum of the audio file</strong> is deleted when you delete the recording.</li>
   <li><strong>A deleted recording:</strong> the transcript and the feedback are deleted. Only the fact that
-  it existed (date, topic and length) is kept, because the preview allows at most 10 recordings and
+  it existed (date, topic and length) is kept, because the number of recordings is limited and
   deleted ones count. It is removed when you delete your account.</li>
   <li><strong>Operational logs</strong> contain ids and times, not what you said, and are kept for a short
   time.</li>
 </ul>
 
-<h2>6. How to delete your data</h2>
+<h2 id="delete">6. How to delete your data</h2>
 <ul>
   <li><strong>A recording:</strong> delete it in Tala. The transcript and the feedback are then deleted from
   the server (see section 5 for what remains).</li>
@@ -98,8 +115,9 @@ behalf. We read transcripts and feedback only when needed to fix errors or impro
   name. Or email
   <a href="mailto:info@techresources.se?subject=Delete%20my%20Tala%20account">info@techresources.se</a> from the
   address you signed in with. We then delete <strong>everything</strong> we hold about you: the account, all
-  transcripts and feedback, the cost records and the sign-ins. We confirm when it is done, within a
-  month at the latest. Signing out in Tala (Logga ut) removes the sign-in from the phone.</li>
+  transcripts and feedback, the cost records, the data about the subscription and the sign-ins. We
+  confirm when it is done, within a month at the latest. A subscription continues until you cancel it in
+  the App Store or Google Play. Signing out in Tala (Logga ut) removes the sign-in from the phone.</li>
   <li><strong>The rest of the app:</strong> Framsteg → Nollställ allt (Progress → Reset all) removes all
   practice history. Uninstalling the app removes everything the app has saved on the phone.</li>
 </ul>
